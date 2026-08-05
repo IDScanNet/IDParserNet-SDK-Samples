@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.6.11709.129 insiders
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InMemoryControllerSample", "InMemoryControllerSample\InMemoryControllerSample.csproj", "{856ABDF9-C71E-D82C-E93D-00DB37203088}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PersistentControllerSample", "PersistentControllerSample\PersistentControllerSample.csproj", "{5490C9DE-4BCF-47D7-932F-042C5206F267}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{856ABDF9-C71E-D82C-E93D-00DB37203088}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{856ABDF9-C71E-D82C-E93D-00DB37203088}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{856ABDF9-C71E-D82C-E93D-00DB37203088}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{856ABDF9-C71E-D82C-E93D-00DB37203088}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5490C9DE-4BCF-47D7-932F-042C5206F267}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5490C9DE-4BCF-47D7-932F-042C5206F267}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5490C9DE-4BCF-47D7-932F-042C5206F267}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5490C9DE-4BCF-47D7-932F-042C5206F267}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9FD8584B-EF67-4C50-B925-12EF7FFDBEEE}
+	EndGlobalSection
+EndGlobal
